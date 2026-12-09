@@ -1,3 +1,4 @@
+<img width="736" height="736" alt="vPTF4i47ggUdMuzKnKuILBAT22uGg6o9s92YTKmF" src="https://github.com/user-attachments/assets/80b03519-46f5-49e4-917b-893b7bfd4d08" />
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
@@ -6,6 +7,15 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
+<img width="782" height="873" alt="Screenshot 2026-12-10 043219" src="https://github.com/user-attachments/assets/e2d66bb3-8d67-4aba-9c9c-57286f98bf02" />
+<img width="797" height="848" alt="Screenshot 2026-12-10 043235" src="https://github.com/user-attachments/assets/994ab579-298c-4618-8df5-f65e4f76a966" />
+<img width="1917" height="957" alt="Screenshot 2026-12-10 043305" src="https://github.com/user-attachments/assets/686f9f45-fe02-4561-8a86-c934d6b05145" />
+<img width="1917" height="963" alt="Screenshot 2026-12-10 043319" src="https://github.com/user-attachments/assets/fe0c3d38-e248-4223-acc1-1e1ee807880f" />
+<img width="1917" height="913" alt="Screenshot 2026-12-10 043332" src="https://github.com/user-attachments/assets/ac2f01e9-8452-4deb-bf35-f4e664ddc138" />
+<img width="1917" height="956" alt="Screenshot 2026-12-10 043347" src="https://github.com/user-attachments/assets/15652a45-a82f-441c-b501-bb1306406f86" />
+<img width="1917" height="928" alt="Screenshot 2026-12-10 043358" src="https://github.com/user-attachments/assets/43e1273e-fd5f-41af-a2ca-a78b38e027b3" />
+<img width="1917" height="923" alt="Screenshot 2026-12-10 043410" src="https://github.com/user-attachments/assets/8c249bb9-cca6-4c94-bace-ee10993872c9" />
+<img width="1917" height="970" alt="Screenshot 2026-12-10 043423" src="https://github.com/user-attachments/assets/390c61b5-32ae-4c6e-8593-b63f19d569be" />
 
 ## About Laravel
 
@@ -49,6 +59,9 @@ Thank you for considering contributing to the Laravel framework! The contributio
 ## Code of Conduct
 
 In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+<img width="1917" height="970" alt="Screenshot 2026-12-10 043423" src="https://github.com/user-attachments/assets/ffc8d73c-d357-4b05-9d51-0b4cb8643758" />
+<img width="1917" height="970" alt="Screenshot 2026-12-10 043423" src="https://github.com/user-attachments/assets/a673dda9-76e3-40c0-9da3-1a1c54673605" />
+
 
 ## Security Vulnerabilities
 
